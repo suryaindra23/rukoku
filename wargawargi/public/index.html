@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Warga Wargi</title>
+<meta name="description" content="Desa virtual yang dibangun dari usulan warganya. Jalan-jalan, kerja, main, dan ngobrol bareng di browser.">
+<meta name="theme-color" content="#d9125f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d9125f'/%3E%3Cpath d='M5 16 16 7l11 9v9H5z' fill='%23ffd21f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="map" tabindex="0" aria-label="Peta desa. Gerak dengan WASD atau tombol panah."></canvas>
+<header>
+  <div class="brand"><h1>Warga Wargi</h1><p id="status">Menyambung...</p></div>
+  <button id="purse" hidden aria-label="Buka Dompet"><i class="coin"></i><b id="coins">0</b></button>
+</header>
+<div id="notice" hidden><span></span><button type="button" id="hear">Dengarkan</button><button type="button" id="nclose" aria-label="Tutup pengumuman">&times;</button></div>
+<div id="strip" hidden></div>
+<div id="toast" role="status"></div>
+<div id="stick" aria-hidden="true"><i></i></div>
+<div id="ridebar" hidden></div>
+<button id="act" hidden></button>
+<nav id="dock" aria-label="Menu">
+  <button data-p="hp">HP Warga</button><button data-p="chat">Chat</button><button data-p="arah">Arah</button><button id="emo">Emote</button><button id="zoomb">Jauh</button>
+</nav>
+<div id="emotes" hidden></div>
+<section id="panel" hidden aria-labelledby="ptitle">
+  <div class="ptop"><button id="pback" aria-label="Kembali">&lsaquo;</button><h2 id="ptitle"></h2><span id="pclock"></span><button id="pclose" aria-label="Tutup">&times;</button></div>
+  <div id="pbody"></div>
+</section>
+<section id="game" hidden aria-label="Permainan"></section>
+<div id="gate"><div class="load"><h2>Warga Wargi</h2><div class="stripe"></div><p id="tip"></p><p id="gmsg">Menyambung ke desa...</p></div></div>
+<script src="map.js"></script>
+<script src="data.js"></script>
+<script src="sound.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+<script src="hp.js"></script>
+<script src="games.js"></script>
+<script>App.start();</script>
+</body>
+</html>

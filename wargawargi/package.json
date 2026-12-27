@@ -1,0 +1,18 @@
+{
+  "name": "wargawargi",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Desa virtual 2D multiplayer yang dibangun dari usulan warganya",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "build": "node preview/build.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
