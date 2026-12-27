@@ -1,0 +1,54 @@
+.depan { background: var(--dasar); overflow-x: clip; }
+.depan h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
+.depan p { max-width: 58ch; }
+.depan-kepala { display: flex; justify-content: space-between; align-items: center; padding: 6px clamp(16px, 5vw, 64px); background: var(--petrol); border-bottom: 6px solid var(--petrol-tua); }
+.depan-kepala a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; margin: 0 -8px; color: #fff; font-weight: 700; }
+.depan-kepala .merek { font: 700 1.7rem/1 var(--judul); color: var(--kuning); text-decoration: none; }
+
+.muka { position: relative; }
+.potret { display: block; width: 100%; height: clamp(320px, 56vw, 760px); background: #93b878; }
+.plakat { background: var(--petrol); color: #fff; padding: 28px clamp(16px, 5vw, 64px) 32px; display: grid; gap: 16px; }
+.plakat h1 { font-size: clamp(2.5rem, 9vw, 4.4rem); color: var(--kuning); line-height: .95; }
+.plakat p { font-size: 1.1rem; }
+.ajakan { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (min-width: 900px) {
+  .potret { height: min(760px, calc(100dvh - 62px)); }
+  .plakat { position: absolute; left: clamp(16px, 5vw, 64px); bottom: 40px; width: min(500px, 42vw); padding: 28px; border-radius: 8px; border: 5px solid var(--petrol-tua); }
+  .plakat h1 { font-size: clamp(2.8rem, 4.4vw, 4rem); }
+}
+
+.jejak { padding: clamp(56px, 9vw, 120px) clamp(16px, 5vw, 64px); display: grid; gap: 32px; max-width: 1300px; margin: 0 auto; }
+.jejak > div { display: grid; gap: 16px; align-content: start; }
+.jejak table { border-collapse: collapse; width: 100%; background: #fff; border-top: 14px solid var(--petrol); }
+.jejak th, .jejak td { text-align: left; padding: 14px clamp(10px, 2vw, 22px); border-bottom: 1px solid var(--garis); }
+.jejak th { font: 700 1.5rem/1 var(--judul); color: var(--petrol); }
+.jejak td:last-child { text-align: right; font-weight: 700; font-size: 1.1rem; white-space: nowrap; }
+@media (min-width: 860px) { .jejak { grid-template-columns: 1fr 1.25fr; gap: 72px; align-items: center; } }
+
+.tumbuh { background: #b9d3da; padding: clamp(48px, 7vw, 88px) clamp(16px, 5vw, 64px) 40px; }
+.tumbuh > p { margin-top: 14px; }
+.tumbuh ol { list-style: none; margin: 28px 0 0; padding: 0; display: grid; }
+.tumbuh li { display: grid; grid-template-columns: minmax(0, 170px) 1fr; gap: 16px; align-items: center; border-bottom: 1px solid var(--tepi); padding: 10px 0; }
+.tumbuh li:last-child { border: 0; }
+.tumbuh canvas { display: block; max-width: 100%; height: auto; }
+.tumbuh li div { display: grid; }
+.tumbuh li b { font: 700 1.35rem/1.1 var(--judul); }
+@media (min-width: 760px) {
+  .tumbuh ol { grid-template-columns: repeat(5, 1fr); gap: 8px; }
+  .tumbuh li { grid-template-columns: 1fr; align-content: end; border: 0; justify-items: center; text-align: center; }
+}
+
+.terus-terang { padding: clamp(56px, 9vw, 112px) clamp(16px, 5vw, 64px); display: grid; gap: 40px; max-width: 1300px; margin: 0 auto; }
+.terus-terang div { display: grid; gap: 10px; align-content: start; }
+.terus-terang h2 { font-size: 2rem; }
+@media (min-width: 860px) { .terus-terang { grid-template-columns: 1fr 1fr 1.6fr; gap: 56px; } }
+.depan-kaki { background: var(--petrol-tua); color: #fff; padding: 18px clamp(16px, 5vw, 64px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; }
+.depan-kaki a { color: #fff; display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Urutan kerja */
+.urutan { max-width: 1180px; margin: 0 auto; padding: 56px 20px; display: grid; gap: 14px; }
+.urutan h2 { font-size: clamp(2rem, 6vw, 3.2rem); } .urutan > p { max-width: 62ch; }
+.urutan dl { margin: 12px 0 0; display: grid; gap: 20px; } .urutan dl > div { display: grid; gap: 6px; } .urutan dt { font: 700 1.5rem/1 var(--judul); color: var(--petrol); } .urutan dd { margin: 0; }
+.urutan ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(136px, 1fr)); gap: 2px; }
+.urutan li { background: #fff; border-top: 4px solid var(--petrol); padding: 12px; display: grid; align-content: start; } .urutan li:last-child { border-top-color: var(--kuning); } .urutan li span { color: var(--redup); font-size: .9rem; }
+@media (min-width: 860px) { .urutan dl > div { grid-template-columns: 150px 1fr; align-items: center; } }
